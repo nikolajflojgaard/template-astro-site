@@ -1,0 +1,23 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+<Layout title="Starter Astro Site" description="Use this template for fast business and marketing websites.">
+  <Header />
+  <main>
+    <section class="bg-slate-900 py-24 text-white">
+      <div class="mx-auto max-w-6xl px-4">
+        <p class="mb-4 text-sm uppercase tracking-widest text-white/60">Astro starter</p>
+        <h1 class="mb-6 text-4xl font-bold md:text-6xl">Fast marketing sites without frontend theater</h1>
+        <p class="mb-8 max-w-2xl text-lg text-white/80">Built for brochure sites, local business pages, landing pages and SEO-first websites where speed and clarity matter.</p>
+        <div class="flex flex-col gap-4 sm:flex-row">
+          <a href="/contact" class="rounded-lg bg-emerald-500 px-6 py-3 font-semibold text-white">Primary CTA</a>
+          <a href="/about" class="rounded-lg border border-white/20 px-6 py-3 font-semibold text-white">Secondary CTA</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
